@@ -1,0 +1,22 @@
+{
+  "name": "swiggy-claude",
+  "version": "1.0.0",
+  "description": "AI-powered Swiggy grocery & food ordering via Claude Code + Playwright",
+  "main": "src/swiggy.js",
+  "scripts": {
+    "setup": "node src/setup.js",
+    "login": "node src/session.js",
+    "search": "node src/swiggy.js --mode search",
+    "cart": "node src/swiggy.js --mode cart",
+    "addresses": "node src/swiggy.js --mode addresses",
+    "help": "node src/swiggy.js --mode help"
+  },
+  "dependencies": {
+    "playwright": "^1.58.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["swiggy", "claude", "playwright", "automation", "grocery", "instamart"],
+  "license": "MIT"
+}
